@@ -1,5 +1,111 @@
 * {
   box-sizing: border-box;
-  background-color: #111111;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+body {
+  margin: 0;
+}
+
+/* Aqui vamos a meter los estilos del header */
+.header-container {
+  display: flex;
+  align-items: center;
+  margin-top: 3rem;
+}
+
+.icons {
+  display: flex;
+  flex-direction: column;
+  margin-left: 3rem;
+}
+
+.icons img {
+  max-width: 2rem;
+  max-height: 2rem;
+}
+
+.listas {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  /* background-color: red; */
+}
+
+.listas h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.2rem;
+}
+
+/* ahora vamos con el nav */
+
+.nav-options {
+  display: flex;
+  background-color: #2d487b;
+  border-radius: 5px;
+  justify-content: space-around;
+  margin-top: 4rem;
+}
+
+.nav-options a {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.5rem;
   color: white;
+  font-weight: 200;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+/* ahora son los estilos del hero */
+
+.hero-container {
+  margin-top: 4rem;
+  position: relative;
+}
+
+.hero-container img {
+  display: block;
+  width: 99.4vw;
+  height: 35vh;
+  margin: 0 auto;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  background-color: black;
+  top: 0;
+  left: 15rem;
+  width: 35vw;
+  height: 35vh;
+  opacity: 0.8;
+}
+
+.hero-overlay h1 {
+  color: white;
+  font-size: 3rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-overlay p {
+  color: white;
+  font-size: 2rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-overlay a {
+  color: white;
+}
+
+/* esto son los estilos del footer */
+
+.container h3 {
+  text-align: center;
+  font-size: 1.5rem;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 3rem;
 }
